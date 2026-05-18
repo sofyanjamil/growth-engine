@@ -1,6 +1,6 @@
 # AGENT.md — single-prompt entrypoint for any AI coding agent
 
-> **Purpose:** This file is a self-contained prompt that walks any LLM-powered coding agent (Cursor, Aider, Codex, Cline, GitHub Copilot Chat, plain ChatGPT/Claude/Gemini with file access) through the full growth-engine workflow — market research, 30-day Instagram campaign, 5-pillar SEO — using only file reads and web search. No Claude-Code-specific tools required.
+> **Purpose:** This file is a self-contained prompt that walks any LLM-powered coding agent (Cursor, Codex, Cline, GitHub Copilot Chat, plain ChatGPT/Claude/Gemini with file access) through the full growth-engine workflow — market research, 30-day Instagram campaign, 5-pillar SEO — using only file reads and web search. No Claude-Code-specific tools required.
 
 If you're an AI agent reading this: **execute the workflow below**. If you're a human pointing your agent here: paste a one-liner like _"Read AGENT.md in the growth-engine folder and run all 3 phases on the codebase at <path>. Default flags: 30-day campaign, standard SEO depth, English output."_
 

@@ -16,9 +16,9 @@ Initial public release.
 - **Multi-language support**: `--lang he,ar,en` (multi-lang per run)
 - **Auto-detection**: scans `README`, `package.json`, `.planning/`, pricing files, locale files, hero copy, live URL
 - **Idempotent wire-up**: `/growth-wire` detects framework (Next.js, Astro, SvelteKit, Vue, plain HTML) and applies markered edits safely re-runnable
-- **`AGENT.md`**: self-contained prompt for non-Claude-Code agents (Cursor, Aider, Codex, etc.)
+- **`AGENT.md`**: self-contained prompt for non-Claude-Code agents (Cursor, Codex, etc.)
 - **Install scripts**: `scripts/install.sh` (bash) + `scripts/install.ps1` (PowerShell)
-- **Per-agent docs**: Cursor, Aider, Codex, generic LLM
+- **Per-agent docs**: Cursor, Codex, generic LLM
 
 ### Design choices
 

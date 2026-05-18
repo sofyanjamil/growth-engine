@@ -91,7 +91,6 @@ git clone https://github.com/sofyanjamil/growth-engine
 Then point your agent at `AGENT.md`. Per-agent guides:
 
 - **Cursor** — [`using-with-cursor.md`](using-with-cursor.md)
-- **Aider** — [`using-with-aider.md`](using-with-aider.md)
 - **Codex / GitHub Copilot CLI / others** — [`using-with-codex.md`](using-with-codex.md)
 - **Any agent (generic)** — [`using-with-any-agent.md`](using-with-any-agent.md)
 

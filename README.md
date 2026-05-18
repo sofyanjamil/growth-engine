@@ -142,7 +142,7 @@ git clone https://github.com/sofyanjamil/growth-engine tools/growth-engine
 # then symlink into the plugin dir, or commit tools/growth-engine/ for team-wide use
 ```
 
-### Option D — Other AI coding agents (Cursor, Aider, Codex, Cline, etc.)
+### Option D — Other AI coding agents (Cursor, Codex, Cline, etc.)
 
 ```bash
 git clone https://github.com/sofyanjamil/growth-engine
@@ -151,7 +151,6 @@ git clone https://github.com/sofyanjamil/growth-engine
 Then point your agent at [`AGENT.md`](AGENT.md) — a single self-contained prompt that walks any LLM through all 3 phases using only file reads + web search. See per-agent guides:
 
 - [Cursor](docs/using-with-cursor.md)
-- [Aider](docs/using-with-aider.md)
 - [Codex / GitHub Copilot CLI](docs/using-with-codex.md)
 - [Any other agent](docs/using-with-any-agent.md)
 

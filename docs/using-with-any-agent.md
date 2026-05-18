@@ -1,6 +1,6 @@
 # Using growth-engine with any LLM-based agent
 
-If your agent isn't covered by the dedicated guides ([Cursor](using-with-cursor.md), [Aider](using-with-aider.md), [Codex/Copilot/Cline](using-with-codex.md)), this generic guide applies.
+If your agent isn't covered by the dedicated guides ([Cursor](using-with-cursor.md), [Codex/Copilot/Cline](using-with-codex.md)), this generic guide applies.
 
 ## Minimum agent requirements
 
