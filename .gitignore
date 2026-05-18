@@ -1,0 +1,25 @@
+# growth-engine output (the plugin produces growth/ in the invoking project — never commit it inside the plugin repo itself)
+growth/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor cruft
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (in case anyone adds CI tooling later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env files (defensive — there shouldn't be any, plugin uses no API keys)
+.env
+.env.*
+!.env.example

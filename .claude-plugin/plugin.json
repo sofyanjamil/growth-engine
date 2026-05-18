@@ -1,0 +1,11 @@
+{
+  "name": "growth-engine",
+  "version": "0.1.0",
+  "description": "End-to-end growth: market research + 30-day Instagram campaign + 5-pillar SEO/AI-SEO for any codebase",
+  "author": {
+    "name": "Sofya",
+    "email": "sofyanejmail@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["marketing", "seo", "market-research", "instagram", "content-generation", "ai-seo"]
+}
